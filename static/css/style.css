@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffeef4;
+    color: #3a1c28;
+    margin: 0;
+}
+
+header {
+    background-color: #f48fb1;
+    padding: 12px 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #FFA500;
+}
+
+.card {
+    max-width: 600px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(216, 27, 96, 0.12);
+}
+
+form div {
+    margin-bottom: 10px;
+}
+
+.input-field {
+    padding: 6px 8px;
+    border: 1px solid #f48fb1;
+    border-radius: 4px;
+}
+
+.btn, .btn-primary {
+    background-color: #ec407a;
+    color: #ffffff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
